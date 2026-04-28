@@ -86,5 +86,10 @@ namespace lab_6
             int ID = (int)dataGridView1.CurrentRow.Cells[0].Value;
             pictureBox1.Image = Image.FromFile($@"Pictures\{DB.Table_Motorbike.Find(ID).Picture}");
         }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
