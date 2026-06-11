@@ -49,7 +49,7 @@
             this.Back.BackColor = System.Drawing.SystemColors.ButtonHighlight;
             this.Back.Location = new System.Drawing.Point(12, 12);
             this.Back.Name = "Back";
-            this.Back.Size = new System.Drawing.Size(150, 49);
+            this.Back.Size = new System.Drawing.Size(170, 35);
             this.Back.TabIndex = 0;
             this.Back.Text = "Назад";
             this.Back.UseVisualStyleBackColor = false;
@@ -136,9 +136,9 @@
             // ADD
             // 
             this.ADD.BackColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.ADD.Location = new System.Drawing.Point(410, 236);
+            this.ADD.Location = new System.Drawing.Point(439, 242);
             this.ADD.Name = "ADD";
-            this.ADD.Size = new System.Drawing.Size(215, 41);
+            this.ADD.Size = new System.Drawing.Size(156, 41);
             this.ADD.TabIndex = 11;
             this.ADD.Text = "Добавить";
             this.ADD.UseVisualStyleBackColor = false;
@@ -147,9 +147,9 @@
             // pictureBox1
             // 
             this.pictureBox1.BackColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.pictureBox1.Location = new System.Drawing.Point(410, 94);
+            this.pictureBox1.Location = new System.Drawing.Point(407, 35);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(215, 109);
+            this.pictureBox1.Size = new System.Drawing.Size(215, 168);
             this.pictureBox1.TabIndex = 12;
             this.pictureBox1.TabStop = false;
             this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
@@ -166,7 +166,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(634, 316);
             this.Controls.Add(this.comboBox1);
             this.Controls.Add(this.pictureBox1);
@@ -182,7 +182,7 @@
             this.Controls.Add(this.label1);
             this.Controls.Add(this.Back);
             this.Name = "FormAddUPDMD";
-            this.Text = "Form1";
+            this.Text = "Moto";
             this.Load += new System.EventHandler(this.FormAddUPDMD_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);

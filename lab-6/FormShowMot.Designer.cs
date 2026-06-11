@@ -60,7 +60,7 @@
             this.dataGridView1.DataSource = this.tableMotorbikeBindingSource;
             this.dataGridView1.Location = new System.Drawing.Point(12, 12);
             this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(658, 426);
+            this.dataGridView1.Size = new System.Drawing.Size(658, 364);
             this.dataGridView1.TabIndex = 0;
             this.dataGridView1.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
             this.dataGridView1.Click += new System.EventHandler(this.dataGridView1_Click);
@@ -117,9 +117,9 @@
             // 
             // ADD
             // 
-            this.ADD.Location = new System.Drawing.Point(747, 247);
+            this.ADD.Location = new System.Drawing.Point(734, 247);
             this.ADD.Name = "ADD";
-            this.ADD.Size = new System.Drawing.Size(155, 50);
+            this.ADD.Size = new System.Drawing.Size(197, 50);
             this.ADD.TabIndex = 2;
             this.ADD.Text = "Добавить";
             this.ADD.UseVisualStyleBackColor = true;
@@ -127,9 +127,9 @@
             // 
             // Delete
             // 
-            this.Delete.Location = new System.Drawing.Point(747, 342);
+            this.Delete.Location = new System.Drawing.Point(734, 342);
             this.Delete.Name = "Delete";
-            this.Delete.Size = new System.Drawing.Size(155, 50);
+            this.Delete.Size = new System.Drawing.Size(197, 50);
             this.Delete.TabIndex = 3;
             this.Delete.Text = "Удалить";
             this.Delete.UseVisualStyleBackColor = true;
@@ -139,14 +139,14 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(992, 450);
             this.Controls.Add(this.Delete);
             this.Controls.Add(this.ADD);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.dataGridView1);
             this.Name = "FormShowMot";
-            this.Text = "Form1";
+            this.Text = "Moto";
             this.Load += new System.EventHandler(this.FormShowMot_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.tableMotorbikeBindingSource)).EndInit();

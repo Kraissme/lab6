@@ -77,7 +77,7 @@ namespace lab_6
 
             Table_Motorbike Ntable_Motorbike = new Table_Motorbike();
             Ntable_Motorbike.ID = FLplus1();
-            Ntable_Motorbike.Brand = comboBox1();
+            Ntable_Motorbike.Brand = comboBox1.Text;
             Ntable_Motorbike.Model = textBoxModel.Text;
             Ntable_Motorbike.Price = Convert.ToSingle(textBoxPrice.Text);
             Ntable_Motorbike.Horsepower = Convert.ToInt32(textBox4.Text);
@@ -154,9 +154,11 @@ namespace lab_6
         private int FLplus1()
         {
             int max = 0;
-            foreach (Table_Motorbike TB in vsTable_Motorbike) ;
-            if (max < TB.ID) max = TB.ID;
-            return ++max;
+            foreach (Table_Motorbike TB in vsTable_Motorbike)
+            {
+                if (max < TB.ID) max = TB.ID;
+            }
+            return ++max; //karpunkova
         }
     }
 }
